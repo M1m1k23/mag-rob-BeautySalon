@@ -1,0 +1,54 @@
+.contacts-sec {
+  text-align: center;
+
+  &__title {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: #383838;;
+  }
+
+  &__map-wrap {
+    position: relative;
+    width: 100%;
+    height: 420px;
+  }
+
+  &__map {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  &__info {
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    transform: translateY(-50%);
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+    text-align: left;
+    width: 260px;
+  }
+
+  &__icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  &__phone {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #000;
+    text-decoration: none;
+  }
+
+  &__schedule,
+  &__address {
+    margin-top: 15px;
+    font-size: 15px;
+  }
+}

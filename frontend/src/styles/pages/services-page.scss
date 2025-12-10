@@ -1,0 +1,21 @@
+.services-page {
+  padding-top: 40px;
+  padding-bottom: 80px;
+  &__nav {
+    margin-bottom: 24px;
+  }
+  &__title {
+    font-weight: 500;
+    font-size: 36px;
+    color: #383838;
+  }
+
+  &__wrap {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    @media (max-width: 640px) {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}
